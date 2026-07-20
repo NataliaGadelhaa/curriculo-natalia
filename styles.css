@@ -217,6 +217,31 @@ a { color: inherit; text-decoration: none; }
   color: var(--text-secondary);
   max-width: 62ch;
 }
+.exp-destaque {
+  margin-bottom: 8px;
+  padding: 28px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--raio);
+}
+.exp-destaque + .exp { border-top: 0; }
+.exp-selo {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.exp-lista {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  max-width: 68ch;
+}
+.exp-lista li + li { margin-top: 5px; }
 
 /* ---------- Competências ---------- */
 .grade-comp {

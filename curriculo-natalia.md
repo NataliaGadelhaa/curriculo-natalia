@@ -6,7 +6,7 @@ Brasília – DF · (61) 98241-0103 · natymusically@gmail.com
 
 ## Resumo profissional
 
-Técnica em Eventos formada pelo Instituto Federal de Brasília, com prática em organização, logística e comunicação desenvolvida em projetos acadêmicos e de extensão. Atua com produção de conteúdo, produção audiovisual e atendimento ao público, além de inglês avançado e alemão intermediário. Busca a primeira oportunidade profissional para aplicar essas competências e crescer em rotinas administrativas, atendimento e produção de eventos.
+Técnica em Eventos formada pelo Instituto Federal de Brasília, com prática em organização, logística, comunicação e produção audiovisual. Selecionada em 1º lugar em Brasília para o Jugendkurs 2024 do Goethe-Institut, realizou intercâmbio cultural e linguístico na Alemanha. Possui inglês avançado e alemão intermediário e busca a primeira oportunidade em áreas administrativas, atendimento e produção de eventos.
 
 ---
 
@@ -19,6 +19,14 @@ Formação técnica com base em planejamento, organização, logística e execu�
 ---
 
 ## Projetos e experiências relevantes
+
+**Programa PASCH – Goethe-Institut Jugendkurs (JUKU)** — 29/06/2024 a 21/07/2024  
+Intercâmbio cultural e linguístico · Alemanha
+
+- Selecionada em 1º lugar em Brasília para participar do Jugendkurs 2024.
+- Participou de intercâmbio promovido pelo Goethe-Institut no âmbito da iniciativa PASCH.
+- Realizou atividades de aperfeiçoamento do idioma alemão e integração cultural.
+- Desenvolveu autonomia, adaptação cultural, comunicação intercultural e convivência com participantes de diferentes nacionalidades.
 
 **Monitoria de Inglês** — 2024
 Centro Interescolar de Línguas — CIL 01 · Brasília – DF

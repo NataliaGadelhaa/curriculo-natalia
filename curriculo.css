@@ -144,6 +144,13 @@ body {
   margin-bottom: 0;
 }
 
+.item-destaque {
+  border-left: 3px solid var(--cor-destaque);
+  padding: 7px 0 7px 10px;
+  margin-bottom: 10px;
+  background: #f7f8fa;
+}
+
 .item-linha {
   display: flex;
   justify-content: space-between;
@@ -249,7 +256,13 @@ body {
   }
 
   .nome {
-    font-size: 19pt;
+    font-size: 18.5pt;
+  }
+
+  .item-destaque {
+    padding: 4px 0 4px 8px;
+    margin-bottom: 6px;
+    background: transparent;
   }
 
   .titulo-secao {

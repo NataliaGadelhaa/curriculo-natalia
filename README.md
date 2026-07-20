@@ -4,7 +4,8 @@ Projeto de site estático (HTML, CSS e um pouco de JavaScript, sem frameworks e
 sem processo de build) com duas páginas:
 
 - **Portfólio** (`index.html`) — página principal, com visual minimalista e
-  profissional, pensada para recrutadores. É o que aparece ao abrir o endereço
+  profissional, pensada para recrutadores e com destaque para a experiência internacional
+  no Jugendkurs 2024 do Goethe-Institut. É o que aparece ao abrir o endereço
   publicado.
 - **Currículo** (`curriculo.html`) — versão limpa, de uma página, compatível com
   sistemas ATS de recrutamento e pronta para salvar em PDF pela impressão.
