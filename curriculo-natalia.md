@@ -50,7 +50,7 @@ Instituto Federal de Brasília — IFB · Brasília – DF
 
 **Comunicação e conteúdo:** Redação de textos, roteiros e legendas; comunicação presencial e digital; atendimento ao público; realização de entrevistas; revisão de conteúdo.
 
-**Ferramentas digitais:** PowerPoint, Google Slides, planilhas básicas, CapCut e ferramentas similares de edição, edição básica de fotos e vídeos.
+**Ferramentas digitais:** Word e PowerPoint, Google Slides, Excel e planilhas básicas, CapCut e ferramentas similares de edição, edição básica de fotos e vídeos.
 
 **Competências comportamentais:** Trabalho em equipe, proatividade, organização, facilidade de aprendizagem, adaptabilidade e boa atuação em ambientes dinâmicos e multitarefa.
 
@@ -75,3 +75,4 @@ Instituto Federal de Brasília — IFB · Brasília – DF
 
 - Disponibilidade imediata para início.
 - Interesse em oportunidades administrativas, de atendimento, produção de eventos e produção cultural.
+- Em desenvolvimento contínuo: aprofundamento em Excel e Word e em rotinas administrativas.
