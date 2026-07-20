@@ -116,6 +116,7 @@ Esse endereço é público. Por isso o projeto **não** inclui endereço residen
 completo, CPF, RG, data de nascimento, estado civil, nomes de familiares nem
 documentos pessoais — em nenhuma página, metadado, comentário ou configuração.
 
+<<<<<<< HEAD
 ## Publicar em um repositório Git
 
 Dentro da pasta do projeto:
@@ -130,3 +131,5 @@ git push -u origin main
 ```
 
 Depois, siga o **Método 1 — GitHub** para publicar na Vercel.
+=======
+>>>>>>> 5dacd7d5a7f6dc5ea4c444a90f604d1a92274b07
