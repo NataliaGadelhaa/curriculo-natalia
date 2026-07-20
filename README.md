@@ -3,8 +3,9 @@
 Projeto de site estático (HTML, CSS e um pouco de JavaScript, sem frameworks e
 sem processo de build) com duas páginas:
 
-- **Portfólio** (`index.html`) — página principal, com design autoral, animações
-  e navegação. É o que aparece ao abrir o endereço publicado.
+- **Portfólio** (`index.html`) — página principal, com visual minimalista e
+  profissional, pensada para recrutadores. É o que aparece ao abrir o endereço
+  publicado.
 - **Currículo** (`curriculo.html`) — versão limpa, de uma página, compatível com
   sistemas ATS de recrutamento e pronta para salvar em PDF pela impressão.
 
@@ -45,13 +46,13 @@ necessário instalar nada.
   `curriculo.html` (barra de botões e cabeçalho). Atualize em todos. No link do
   telefone, mantenha o formato internacional: `tel:+5561982410103`.
 
-### Seção “Aprendendo agora”
+### Seção “Em desenvolvimento”
 
 Essa seção do portfólio lista habilidades **em desenvolvimento** (Excel, Word,
 rotinas administrativas, liderança/oratória). Ela foi escrita de forma honesta,
 sem afirmar domínio avançado. Ajuste os itens e os rótulos (“Praticando”,
 “Aprofundando”, “Fortalecendo”) conforme a realidade da Natália — é só editar o
-texto dentro do `index.html`, na seção `APRENDENDO AGORA`.
+texto dentro do `index.html`, na seção “Em desenvolvimento”.
 
 ## Como imprimir o currículo ou salvar como PDF
 
@@ -116,7 +117,6 @@ Esse endereço é público. Por isso o projeto **não** inclui endereço residen
 completo, CPF, RG, data de nascimento, estado civil, nomes de familiares nem
 documentos pessoais — em nenhuma página, metadado, comentário ou configuração.
 
-<<<<<<< HEAD
 ## Publicar em um repositório Git
 
 Dentro da pasta do projeto:
@@ -131,5 +131,3 @@ git push -u origin main
 ```
 
 Depois, siga o **Método 1 — GitHub** para publicar na Vercel.
-=======
->>>>>>> 5dacd7d5a7f6dc5ea4c444a90f604d1a92274b07

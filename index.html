@@ -3,306 +3,271 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio de Natália Lins — técnica em Eventos, com produção audiovisual, cultural e comunicação. Brasília–DF.">
-  <meta name="theme-color" content="#1b1512">
-  <meta property="og:title" content="Natália Lins — Eventos, Audiovisual & Cultura">
-  <meta property="og:description" content="Portfólio de Natália Lins — técnica em Eventos, produção audiovisual e cultural. Brasília–DF.">
+  <meta name="description" content="Portfólio de Natália Lins — técnica em Eventos, com experiência em organização, comunicação, produção cultural e audiovisual. Brasília–DF.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Natália Lins — Portfólio Profissional">
+  <meta property="og:description" content="Técnica em Eventos, com experiência em organização, comunicação, produção cultural e audiovisual. Brasília–DF.">
   <meta property="og:type" content="website">
-  <title>Natália Lins — Eventos, Audiovisual & Cultura</title>
+  <title>Natália Lins | Portfólio Profissional</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
 
-  <!-- Barra superior -->
-  <header class="topo">
-    <a class="marca" href="#inicio">NL<span class="marca-ponto">.</span></a>
-    <nav class="menu" aria-label="Navegação principal">
-      <a href="#programacao">Projetos</a>
-      <a href="#fazeres">O que faço</a>
-      <a href="#agora">Aprendendo</a>
-      <a href="#contato">Contato</a>
-    </nav>
-    <a class="botao-topo" href="./curriculo.html">Currículo</a>
+  <!-- Cabeçalho fixo -->
+  <header class="cabecalho">
+    <div class="cabecalho-interno">
+      <a class="marca" href="#topo">Natália Lins</a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#experiencia">Experiência</a>
+        <a href="#competencias">Competências</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-secundario btn-nav" href="./curriculo.html">Currículo</a>
+    </div>
   </header>
 
-  <main id="inicio">
+  <main id="topo">
 
-    <!-- HERO -->
-    <section class="hero">
-      <p class="eyebrow reveal">
-        <span class="saudacao" id="saudacao" aria-live="polite">Olá</span>,
-        sou a Natália · Brasília–DF
-      </p>
-      <h1 class="hero-nome reveal">
-        Natália<span class="hero-sobrenome"> Lins</span>
-      </h1>
-      <p class="hero-frase reveal">
-        Técnica em <strong>Eventos</strong> trabalhando na fronteira entre
-        <strong>organização</strong>, <strong>comunicação</strong> e
-        <strong>produção audiovisual</strong>.
-      </p>
-      <p class="hero-texto reveal">
-        Gosto de tirar ideias do papel: planejar, articular pessoas e transformar
-        tudo isso em experiências e conteúdos que comunicam de verdade. Estou em
-        busca da minha primeira oportunidade para colocar isso em prática.
-      </p>
-      <div class="hero-acoes reveal">
-        <a class="btn btn-cheio" href="#contato">Vamos conversar</a>
-        <a class="btn btn-linha" href="./curriculo.html">Ver currículo</a>
+    <!-- Apresentação -->
+    <section class="secao apresentacao">
+      <div class="apresentacao-grade">
+        <div class="apresentacao-texto">
+          <p class="sobretitulo">Brasília–DF · Disponível para início imediato</p>
+          <h1>Natália Lins</h1>
+          <p class="funcao">
+            Técnica em Eventos · Produção cultural e audiovisual · Comunicação
+          </p>
+          <p class="intro">
+            Profissional em início de carreira, com formação técnica em Eventos e
+            experiência prática em organização, comunicação e produção audiovisual
+            adquirida em projetos acadêmicos e de extensão. Em busca da primeira
+            oportunidade para contribuir com organização, proatividade e qualidade
+            em áreas administrativas, de atendimento e de produção de eventos.
+          </p>
+          <div class="acoes">
+            <a class="btn btn-primario" href="#contato">Entrar em contato</a>
+            <a class="btn btn-secundario" href="./curriculo.html">Ver currículo</a>
+          </div>
+        </div>
+
+        <aside class="ficha" aria-label="Informações rápidas">
+          <dl>
+            <div class="ficha-item">
+              <dt>Localização</dt>
+              <dd>Brasília–DF</dd>
+            </div>
+            <div class="ficha-item">
+              <dt>Idiomas</dt>
+              <dd>Português (nativo) · Inglês (avançado) · Alemão (intermediário)</dd>
+            </div>
+            <div class="ficha-item">
+              <dt>Áreas de interesse</dt>
+              <dd>Eventos, produção cultural, administrativo e atendimento</dd>
+            </div>
+            <div class="ficha-item">
+              <dt>Disponibilidade</dt>
+              <dd>Imediata</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
     </section>
 
-    <!-- TICKER / marquee -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-trilha">
-        <span>Produção de eventos</span><span class="ticker-sep">✦</span>
-        <span>Audiovisual</span><span class="ticker-sep">✦</span>
-        <span>Comunicação</span><span class="ticker-sep">✦</span>
-        <span>Atendimento</span><span class="ticker-sep">✦</span>
-        <span>Inglês avançado</span><span class="ticker-sep">✦</span>
-        <span>Alemão</span><span class="ticker-sep">✦</span>
-        <span>Produção cultural</span><span class="ticker-sep">✦</span>
-        <span>Roteiro</span><span class="ticker-sep">✦</span>
-        <span>Organização</span><span class="ticker-sep">✦</span>
-        <!-- duplicado para o loop contínuo -->
-        <span>Produção de eventos</span><span class="ticker-sep">✦</span>
-        <span>Audiovisual</span><span class="ticker-sep">✦</span>
-        <span>Comunicação</span><span class="ticker-sep">✦</span>
-        <span>Atendimento</span><span class="ticker-sep">✦</span>
-        <span>Inglês avançado</span><span class="ticker-sep">✦</span>
-        <span>Alemão</span><span class="ticker-sep">✦</span>
-        <span>Produção cultural</span><span class="ticker-sep">✦</span>
-        <span>Roteiro</span><span class="ticker-sep">✦</span>
-        <span>Organização</span><span class="ticker-sep">✦</span>
-      </div>
-    </div>
-
-    <!-- PROGRAMAÇÃO / Projetos -->
-    <section class="secao" id="programacao">
-      <div class="secao-cabeca reveal">
-        <span class="secao-num">01</span>
-        <h2 class="secao-titulo">Programação</h2>
-        <p class="secao-linha">Projetos e experiências que me formaram até aqui.</p>
+    <!-- Experiência -->
+    <section class="secao" id="experiencia">
+      <div class="secao-cabeca">
+        <span class="rotulo">Experiência</span>
+        <h2>Projetos e experiências</h2>
       </div>
 
-      <ol class="lineup">
-        <li class="ato reveal">
-          <div class="ato-ano"><span>2024</span></div>
-          <div class="ato-corpo">
-            <h3 class="ato-titulo">Monitoria de Inglês</h3>
-            <p class="ato-local">Centro Interescolar de Línguas — CIL 01 · Brasília–DF</p>
-            <p class="ato-desc">
-              Acompanhei alunos no aprendizado da língua inglesa: esclareci dúvidas,
-              preparei materiais de apoio e conduzi atividades. Foi onde afiei
-              comunicação, didática e organização.
+      <div class="lista-exp">
+        <article class="exp">
+          <div class="exp-periodo">2024</div>
+          <div class="exp-conteudo">
+            <h3>Monitoria de Inglês</h3>
+            <p class="exp-org">Centro Interescolar de Línguas — CIL 01 · Brasília–DF</p>
+            <p class="exp-desc">
+              Acompanhamento de alunos no aprendizado da língua inglesa, com
+              esclarecimento de dúvidas, preparação de materiais de apoio e condução
+              de atividades. Desenvolvimento de comunicação, didática e organização.
             </p>
-            <ul class="tags">
-              <li>Ensino</li><li>Comunicação</li><li>Organização</li>
-            </ul>
           </div>
-        </li>
-
-        <li class="ato reveal">
-          <div class="ato-ano"><span>2024–25</span></div>
-          <div class="ato-corpo">
-            <h3 class="ato-titulo">Projeto de Extensão “Meninas em Rede”</h3>
-            <p class="ato-local">Instituto Federal de Brasília — IFB · Brasília–DF</p>
-            <p class="ato-desc">
-              Ajudei a criar e fortalecer uma comunidade de apoio a meninas e mulheres
-              no campus. Planejei ações, organizei encontros e produzi conteúdos de
-              divulgação e conscientização para públicos diferentes.
-            </p>
-            <ul class="tags">
-              <li>Articulação</li><li>Eventos</li><li>Conteúdo</li>
-            </ul>
-          </div>
-        </li>
-
-        <li class="ato reveal">
-          <div class="ato-ano"><span>2023–25</span></div>
-          <div class="ato-corpo">
-            <h3 class="ato-titulo">Projeto de Extensão “Viagem Ancestral”</h3>
-            <p class="ato-local">Instituto Federal de Brasília — IFB · Brasília–DF</p>
-            <p class="ato-desc">
-              Colaborei na produção de um documentário sobre a pauta indígena e os
-              saberes ancestrais no ensino brasileiro. Redigi e revisei roteiro,
-              realizei entrevistas, narrei trechos, participei da viagem de campo e
-              cuidei da seleção, corte e montagem das gravações.
-            </p>
-            <ul class="tags">
-              <li>Roteiro</li><li>Entrevistas</li><li>Edição</li><li>Pesquisa</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- O QUE FAÇO / Skills -->
-    <section class="secao" id="fazeres">
-      <div class="secao-cabeca reveal">
-        <span class="secao-num">02</span>
-        <h2 class="secao-titulo">O que faço bem</h2>
-        <p class="secao-linha">Competências construídas na prática, sem barrinhas nem estrelas.</p>
-      </div>
-
-      <div class="cartoes">
-        <article class="cartao reveal">
-          <h3>Eventos &amp; organização</h3>
-          <p>Logística de eventos, cronogramas, organogramas e fluxos, concepção e
-             execução, organização de dados e listas.</p>
         </article>
-        <article class="cartao reveal">
-          <h3>Comunicação &amp; conteúdo</h3>
+
+        <article class="exp">
+          <div class="exp-periodo">2024 – 2025</div>
+          <div class="exp-conteudo">
+            <h3>Projeto de Extensão “Meninas em Rede”</h3>
+            <p class="exp-org">Instituto Federal de Brasília — IFB · Brasília–DF</p>
+            <p class="exp-desc">
+              Participação na criação e no fortalecimento de uma comunidade de apoio
+              a meninas e mulheres no campus. Planejamento de ações, organização de
+              encontros e produção de conteúdos de divulgação e conscientização para
+              diferentes públicos.
+            </p>
+          </div>
+        </article>
+
+        <article class="exp">
+          <div class="exp-periodo">2023 – 2025</div>
+          <div class="exp-conteudo">
+            <h3>Projeto de Extensão “Viagem Ancestral”</h3>
+            <p class="exp-org">Instituto Federal de Brasília — IFB · Brasília–DF</p>
+            <p class="exp-desc">
+              Colaboração na produção de um documentário sobre a pauta indígena e os
+              saberes ancestrais no ensino brasileiro. Redação e revisão de roteiro,
+              realização de entrevistas, narração de trechos, participação em viagem
+              de campo e seleção, corte e montagem das gravações.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Competências -->
+    <section class="secao" id="competencias">
+      <div class="secao-cabeca">
+        <span class="rotulo">Competências</span>
+        <h2>O que posso oferecer</h2>
+      </div>
+
+      <div class="grade-comp">
+        <div class="comp">
+          <h3>Eventos e organização</h3>
+          <p>Logística de eventos, planejamento de cronogramas, organogramas e
+             fluxos, apoio à concepção e execução, organização de dados e listas.</p>
+        </div>
+        <div class="comp">
+          <h3>Comunicação e conteúdo</h3>
           <p>Redação de textos, roteiros e legendas, atendimento ao público,
-             entrevistas e revisão — presencial e digital.</p>
-        </article>
-        <article class="cartao reveal">
-          <h3>Audiovisual</h3>
+             realização de entrevistas e revisão — presencial e digital.</p>
+        </div>
+        <div class="comp">
+          <h3>Produção audiovisual</h3>
           <p>Roteiro, gravação, seleção e montagem, narração e edição básica de
-             foto e vídeo (CapCut e similares).</p>
-        </article>
-        <article class="cartao reveal">
-          <h3>Soft skills</h3>
-          <p>Trabalho em equipe, proatividade, escuta, adaptabilidade e facilidade
-             de aprender — boa em ambientes dinâmicos e multitarefa.</p>
-        </article>
-      </div>
-
-      <div class="idiomas-faixa reveal">
-        <span class="idiomas-rotulo">Idiomas</span>
-        <span class="idioma"><strong>Português</strong> Nativo</span>
-        <span class="idioma"><strong>Inglês</strong> Avançado</span>
-        <span class="idioma"><strong>Alemão</strong> Intermediário</span>
+             fotos e vídeos (CapCut e ferramentas similares).</p>
+        </div>
+        <div class="comp">
+          <h3>Ferramentas digitais</h3>
+          <p>Word, PowerPoint e Google Slides; Excel e planilhas básicas; edição
+             de imagem e vídeo.</p>
+        </div>
+        <div class="comp">
+          <h3>Competências comportamentais</h3>
+          <p>Trabalho em equipe, proatividade, organização, adaptabilidade e
+             facilidade de aprendizagem em ambientes dinâmicos.</p>
+        </div>
+        <div class="comp">
+          <h3>Idiomas</h3>
+          <p>Português — nativo. Inglês — avançado. Alemão — intermediário.</p>
+        </div>
       </div>
     </section>
 
-    <!-- APRENDENDO AGORA / Em desenvolvimento -->
-    <section class="secao" id="agora">
-      <div class="secao-cabeca reveal">
-        <span class="secao-num">03</span>
-        <h2 class="secao-titulo">Aprendendo agora</h2>
-        <p class="secao-linha">Onde estou investindo para crescer no dia a dia de trabalho.</p>
+    <!-- Em desenvolvimento -->
+    <section class="secao" id="desenvolvimento">
+      <div class="secao-cabeca">
+        <span class="rotulo">Em desenvolvimento</span>
+        <h2>Aprimoramento contínuo</h2>
       </div>
 
-      <ul class="agora-lista">
-        <li class="agora-item reveal">
-          <span class="agora-tag">Praticando</span>
+      <div class="grade-dev">
+        <div class="dev">
+          <span class="dev-status">Praticando</span>
           <h3>Excel</h3>
-          <p>Planilhas, organização de dados, fórmulas e relatórios para rotinas
-             administrativas.</p>
-        </li>
-        <li class="agora-item reveal">
-          <span class="agora-tag">Praticando</span>
+          <p>Planilhas, organização de dados, fórmulas e relatórios para rotinas administrativas.</p>
+        </div>
+        <div class="dev">
+          <span class="dev-status">Praticando</span>
           <h3>Word</h3>
-          <p>Documentos profissionais, formatação, modelos e padronização de textos.</p>
-        </li>
-        <li class="agora-item reveal">
-          <span class="agora-tag">Aprofundando</span>
+          <p>Documentos profissionais, formatação e padronização de textos.</p>
+        </div>
+        <div class="dev">
+          <span class="dev-status">Aprofundando</span>
           <h3>Rotinas administrativas</h3>
           <p>Atendimento, organização de agendas e apoio a processos de escritório.</p>
-        </li>
-        <li class="agora-item reveal">
-          <span class="agora-tag">Fortalecendo</span>
-          <h3>Liderança &amp; oratória</h3>
-          <p>Conduzir grupos, apresentar ideias com clareza e coordenar pequenas equipes.</p>
-        </li>
-      </ul>
-    </section>
-
-    <!-- FORMAÇÃO -->
-    <section class="secao" id="formacao">
-      <div class="secao-cabeca reveal">
-        <span class="secao-num">04</span>
-        <h2 class="secao-titulo">Formação</h2>
-      </div>
-      <ul class="formacao">
-        <li class="reveal">
-          <span class="formacao-ano">2023–25</span>
-          <div>
-            <strong>Ensino Médio Integrado ao Técnico em Eventos</strong>
-            <span>Instituto Federal de Brasília — IFB</span>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="formacao-ano">2019–24</span>
-          <div>
-            <strong>Curso de Inglês</strong>
-            <span>Centro Interescolar de Línguas 01 — Brasília</span>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="formacao-ano">2022–25</span>
-          <div>
-            <strong>Curso de Alemão</strong>
-            <span>Centro Interescolar de Línguas 01 — Brasília</span>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <!-- CONTATO -->
-    <section class="secao contato" id="contato">
-      <div class="reveal">
-        <p class="contato-eyebrow">Disponível para começar agora</p>
-        <h2 class="contato-titulo">Bora criar algo<br>juntos?</h2>
-        <p class="contato-texto">
-          Aberta a oportunidades em produção de eventos, produção cultural,
-          atendimento e áreas administrativas — incluindo estágio e jovem aprendiz.
-        </p>
-        <div class="contato-botoes">
-          <a class="btn btn-cheio" href="mailto:natymusically@gmail.com">natymusically@gmail.com</a>
-          <a class="btn btn-linha" href="tel:+5561982410103">(61) 98241-0103</a>
-          <a class="btn btn-linha" href="./curriculo.html">Currículo em PDF</a>
         </div>
+        <div class="dev">
+          <span class="dev-status">Fortalecendo</span>
+          <h3>Liderança e oratória</h3>
+          <p>Condução de grupos, clareza ao apresentar ideias e coordenação de equipes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section class="secao" id="formacao">
+      <div class="secao-cabeca">
+        <span class="rotulo">Formação</span>
+        <h2>Formação acadêmica e cursos</h2>
+      </div>
+
+      <div class="lista-exp">
+        <article class="exp">
+          <div class="exp-periodo">2023 – 2025</div>
+          <div class="exp-conteudo">
+            <h3>Ensino Médio Integrado ao Técnico em Eventos</h3>
+            <p class="exp-org">Instituto Federal de Brasília — IFB · Brasília–DF</p>
+            <p class="exp-desc">
+              Formação técnica com base em planejamento, organização, logística e
+              execução de eventos.
+            </p>
+          </div>
+        </article>
+        <article class="exp">
+          <div class="exp-periodo">2019 – 2024</div>
+          <div class="exp-conteudo">
+            <h3>Curso de Inglês</h3>
+            <p class="exp-org">Centro Interescolar de Línguas 01 · Brasília–DF</p>
+          </div>
+        </article>
+        <article class="exp">
+          <div class="exp-periodo">2022 – 2025</div>
+          <div class="exp-conteudo">
+            <h3>Curso de Alemão</h3>
+            <p class="exp-org">Centro Interescolar de Línguas 01 · Brasília–DF</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="secao contato" id="contato">
+      <div class="secao-cabeca">
+        <span class="rotulo">Contato</span>
+        <h2>Entre em contato</h2>
+      </div>
+      <p class="contato-texto">
+        Aberta a oportunidades em produção de eventos, produção cultural,
+        atendimento e áreas administrativas, incluindo estágio e jovem aprendiz.
+      </p>
+      <div class="contato-lista">
+        <a class="contato-link" href="mailto:natymusically@gmail.com">
+          <span class="contato-rotulo">E-mail</span>
+          <span class="contato-valor">natymusically@gmail.com</span>
+        </a>
+        <a class="contato-link" href="tel:+5561982410103">
+          <span class="contato-rotulo">Telefone</span>
+          <span class="contato-valor">(61) 98241-0103</span>
+        </a>
+        <a class="contato-link" href="./curriculo.html">
+          <span class="contato-rotulo">Currículo</span>
+          <span class="contato-valor">Ver e baixar em PDF</span>
+        </a>
       </div>
     </section>
   </main>
 
   <footer class="rodape">
-    <span>Natália de Lima Pinheiro Lins Gadelha · Brasília–DF</span>
-    <a href="#inicio" class="voltar-topo">Voltar ao topo ↑</a>
+    <span>© 2025 Natália de Lima Pinheiro Lins Gadelha</span>
+    <a href="#topo">Voltar ao topo</a>
   </footer>
 
-  <script>
-    // Saudação trilíngue (PT / EN / DE) — reflete os idiomas da Natália
-    (function () {
-      var el = document.getElementById('saudacao');
-      if (!el) return;
-      var oi = ['Olá', 'Hello', 'Hallo'];
-      var i = 0;
-      setInterval(function () {
-        i = (i + 1) % oi.length;
-        el.style.opacity = '0';
-        setTimeout(function () {
-          el.textContent = oi[i];
-          el.style.opacity = '1';
-        }, 220);
-      }, 2600);
-    })();
-
-    // Revelação suave ao rolar (respeita prefers-reduced-motion)
-    (function () {
-      var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var alvos = document.querySelectorAll('.reveal');
-      if (reduz || !('IntersectionObserver' in window)) {
-        alvos.forEach(function (a) { a.classList.add('visivel'); });
-        return;
-      }
-      var obs = new IntersectionObserver(function (entradas) {
-        entradas.forEach(function (e) {
-          if (e.isIntersecting) {
-            e.target.classList.add('visivel');
-            obs.unobserve(e.target);
-          }
-        });
-      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-      alvos.forEach(function (a) { obs.observe(a); });
-    })();
-  </script>
 </body>
 </html>

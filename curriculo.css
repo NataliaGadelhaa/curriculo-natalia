@@ -6,7 +6,7 @@
 :root {
   --cor-texto: #1a1a1a;
   --cor-suave: #444444;
-  --cor-destaque: #1f3a5f;   /* azul-marinho discreto */
+  --cor-destaque: #244b7a;   /* azul de destaque (mesmo do portfolio) */
   --cor-linha: #d8dce2;
   --fonte-corpo: Arial, Helvetica, sans-serif;
   --fonte-titulo: Georgia, "Times New Roman", serif;
@@ -58,7 +58,7 @@ body {
 
 .acao:hover,
 .acao:focus {
-  background: #16293f;
+  background: #193858;
 }
 
 .acao:focus-visible {
