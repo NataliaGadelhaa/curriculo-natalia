@@ -108,17 +108,3 @@ Esse endereço é público. Por isso, o projeto **não** inclui endereço reside
 completo, CPF, RG, data de nascimento, estado civil, nomes de familiares nem
 documentos pessoais — em nenhuma página, metadado, comentário ou configuração.
 
-## Publicar em um novo repositório Git
-
-A partir da pasta do projeto, no terminal:
-
-```bash
-git init
-git add .
-git commit -m "chore: currículo profissional (site estático)"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/curriculo-natalia.git
-git push -u origin main
-```
-
-Depois, siga o **Método 1 — GitHub** acima para publicar na Vercel.
