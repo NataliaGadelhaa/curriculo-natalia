@@ -1,6 +1,6 @@
 # Natália de Lima Pinheiro Lins Gadelha
 
-Brasília – DF · (61) 98241-0103 · natymusically@gmail.com
+Brasília – DF · 19 anos · (61) 98241-0103 · natymusically@gmail.com
 
 ---
 
@@ -12,9 +12,19 @@ Técnica em Eventos formada pelo Instituto Federal de Brasília, com prática em
 
 ## Formação acadêmica
 
+**Bacharelado em Engenharia Florestal** — 2026 – atual
+Universidade de Brasília — UnB · Brasília – DF
+Graduação em andamento.
+
 **Ensino Médio Integrado ao Curso Técnico em Eventos** — 2023 – 2025
 Instituto Federal de Brasília — IFB · Brasília – DF
 Formação técnica com base em planejamento, organização, logística e execução de eventos.
+
+**Curso de Inglês** — 2019 – 2024
+Centro Interescolar de Línguas 01 — CIL 01 · Brasília – DF
+
+**Curso de Alemão** — 2022 – 2025
+Centro Interescolar de Línguas 01 — CIL 01 · Brasília – DF
 
 ---
 
@@ -69,13 +79,6 @@ Instituto Federal de Brasília — IFB · Brasília – DF
 - Português — Nativo
 - Inglês — Avançado
 - Alemão — Intermediário
-
----
-
-## Cursos complementares
-
-- **Curso de Inglês** — Centro Interescolar de Línguas 01 de Brasília · 2019 – 2024
-- **Curso de Alemão** — Centro Interescolar de Línguas 01 de Brasília · 2022 – 2025
 
 ---
 
